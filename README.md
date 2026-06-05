@@ -1,7 +1,7 @@
 # HeliosHR — AI-Powered Employee Onboarding Automation
 
 **Take-Home Assignment | AI Automation & Integration Engineer**  
-Submitted to: jameelah.hunter@betterup.co
+
 
 ---
 
